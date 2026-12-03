@@ -1,0 +1,55 @@
+{
+  "site": "anandamyogaschool",
+  "originalUrl": "https://anandamyogaschool.com/",
+  "originalDomain": "anandamyogaschool.com",
+  "siteType": "single-page",
+  "industry": "yoga-school",
+  "autoDeploy": false,
+  "homePageLocked": false,
+  "fonts": {
+    "logoFont": "Raleway",
+    "allowed": ["Raleway"],
+    "maxFamilies": 1
+  },
+  "colours": {
+    "brand": ["#F6BE60", "#FF7076"],
+    "maxBrandColours": 2
+  },
+  "header": {
+    "behaviour": "sticky",
+    "navMinPx": 16
+  },
+  "layout": {
+    "maxSideMarginPx": 56,
+    "maxSectionPaddingPx": 64,
+    "maxFooterVh": 0.4,
+    "footerFitsWithLastSection": true,
+    "sectionsFitOneScreen": "single-page",
+    "exemptSelectors": []
+  },
+  "content": {
+    "copy": "short",
+    "allowEyebrows": false,
+    "allowNumberLabels": false
+  },
+  "motion": {
+    "scrollAnimations": "subtle",
+    "allowPinnedSections": false,
+    "allowCursorEffects": false,
+    "heroVideoControls": false
+  },
+  "images": {
+    "allowGeneratedImages": false
+  },
+  "design": {
+    "primary": "#12 Organic Modernism",
+    "supporting": ["#101 Luxury Editorial"],
+    "layout": ["#61 Magazine Grid Layout"],
+    "interaction": ["#71 Micro-interaction-Driven UI"]
+  },
+  "notes": [
+    "Single-page scope and training-first conversion confirmed by the user.",
+    "Raleway matches the original wordmark and is an original site font.",
+    "Sections touch edge to edge; internal spacing remains readable and compact."
+  ]
+}

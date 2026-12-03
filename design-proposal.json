@@ -1,0 +1,18 @@
+{
+  "site": "anandamyogaschool",
+  "industry": "yoga-school",
+  "style": {
+    "primary": "#12 Organic Modernism",
+    "supporting": ["#101 Luxury Editorial"],
+    "layout": ["#61 Magazine Grid Layout"],
+    "interaction": ["#71 Micro-interaction-Driven UI"]
+  },
+  "fonts": ["Raleway"],
+  "palette": ["#F6BE60", "#FF7076", "#2E2A26", "#FFF9F0"],
+  "hero": "editorial training selector beside a full-height original practice photograph with golden intake panel",
+  "sections": ["training-led hero", "asymmetric school story", "tabbed course journal", "split retreat features", "certification and student quote", "five-teacher editorial row", "compact testimonial grid", "three-story journal", "contact and compact footer"],
+  "motifs": ["lotus-petal curves", "sunlit gold fields", "horizontal course folios"],
+  "components": ["CourseTabs", "TrainingSelector", "ContactForm"],
+  "header": "sticky, original logo left, direct text navigation, booking action right",
+  "footer": "compact gold and charcoal footer with contact and local anchors"
+}
